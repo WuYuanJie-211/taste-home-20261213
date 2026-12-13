@@ -20,10 +20,10 @@ entry.
 
 ## The trick
 
-The dish is midnight instant ramen. The trick: whisk a raw egg yolk and a
-spoon of mayo into the hot broth off the boil — the yolk emulsifies with the
-mayo and the broth turns velvety, like it simmered for hours. It sounds
-illegal; it fixes your whole week.
+The dish is rainy-night canned tomato soup. The trick: stir in a pinch of
+baking soda — it fizzes like a science project as it neutralizes the canned
+acidity, the tinny bite disappears, and the soup suddenly tastes like
+someone loves you.
 
 ## License
 

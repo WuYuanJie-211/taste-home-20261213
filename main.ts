@@ -8,7 +8,7 @@ const OUT_FILE = "/output/entry.txt";
 const GATE_MAX_CHARS = 200;
 
 const entry =
-  "Midnight instant ramen goes velvety when you whisk a raw egg yolk and a spoon of mayo into the hot broth — sounds illegal, fixes your whole week.";
+  "Rainy-night canned tomato soup loses its tinny bite when you stir in a pinch of baking soda — it fizzes like a science project, then tastes like someone loves you.";
 
 function main(): void {
   const charCount = [...entry].length;
